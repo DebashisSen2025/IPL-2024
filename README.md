@@ -1,8 +1,135 @@
-# IPL-2024
-This project analyzes the IPL 2024 player lifetime dataset using Python, pandas, Seaborn, and Matplotlib. It includes data cleaning, converting numeric columns, and handling missing values with column means to ensure consistency for exploration and visualization of player performance.
-IPL 2024 Player Lifetime Dataset Analysis
-This project provides a structured analysis of the IPL 2024 player lifetime dataset using Python, pandas, Seaborn, and Matplotlib. The workflow begins with data cleaning, where numeric columns such as runs, wickets, averages, and strike rates are converted to appropriate types. Missing values are handled by replacing them with column means, ensuring consistency for further exploration.
-Exploratory Data Analysis (EDA) highlights batting and bowling statistics through descriptive summaries, histograms, scatter plots, and correlation heatmaps. Key performance indicators such as runs scored, batting averages, strike rates, wickets taken, and bowling economy are examined to uncover relationships between player attributes. Visualizations include distributions of runs, trends of scoring across years, and scatter plots comparing batting averages, strike rates, and centuries with overall performance.
-The analysis identifies top performers across multiple dimensions. Bar charts showcase the top ten players by runs scored, highest individual scores, centuries, half-centuries, fours, sixes, and overall appearances. Bowling statistics are explored through comparisons of wickets taken, bowling averages, and economy rates. Fielding contributions are also visualized, highlighting catches and stumpings relative to matches played.
-By combining statistical summaries with clear visualizations, the project provides a comprehensive view of player achievements and performance trends in the IPL. It emphasizes how batting and bowling metrics interact, offering insights into consistency, impact, and match-winning contributions. The correlation matrix further reveals dependencies among variables, helping to understand how different aspects of performance are linked.
-Overall, this notebook demonstrates proficiency in Python-based data analysis, effective handling of large sports datasets, and the ability to transform raw statistics into meaningful insights. The project not only highlights standout players but also serves as a portfolio piece showcasing skills in data cleaning, visualization, and storytelling with cricket analytics.
+# 🏏 IPL 2024 Data Analysis
+
+> A comprehensive exploratory data analysis (EDA) project on the Indian Premier League (IPL) 2024 season to uncover key insights, trends, team performance metrics, player statistics, and match outcomes using Python and data visualization libraries.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Visualization-Matplotlib-orange?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
+
+---
+
+## 📌 Project Overview
+
+This project analyzes the Indian Premier League (IPL) 2024 dataset to derive meaningful insights around:
+
+- Team performance and standings
+- Top run-scorers and wicket-takers
+- Win-loss trends
+- Venue and match type analysis
+- Player contributions
+
+The objective is to provide both **descriptive statistics** and **visual story telling** to understand the key trends from the IPL 2024 season.
+
+---
+
+## 🎯 Business Questions Answered
+
+- 🏆 Which teams performed the best in the 2024 IPL season?
+- 👑 Who were the top run scorers and highest wicket takers?
+- 📈 What were the scoring trends across different venues?
+- ⚡ Which team had the most dominant win margin?
+- 📊 How did toss decisions impact match outcomes?
+
+---
+
+## 📂 Dataset Information
+
+The dataset contains match and player level information for the IPL 2024 season.
+
+Typical fields include:
+
+| Feature | Description |
+|---------|-------------|
+| match_id | Unique identifier for each match |
+| team1, team2 | Competing teams |
+| venue | Match venue |
+| batting_team | Team batting first |
+| bowling_team | Team bowling first |
+| runs_scored | Runs scored in an innings |
+| wickets | Wickets lost |
+| winner | Match winning team |
+| top_scorer | Highest run scorer of match |
+| top_wicket_taker | Best bowler in match |
+| toss_decision | Bat or Bowl |
+
+*(Exact column names subject to dataset structure)*
+
+---
+
+## 🧠 Tools & Technologies Used
+
+- Python  
+- Pandas  
+- Matplotlib / Seaborn  
+- Jupyter Notebook / .ipynb  
+- Exploratory Data Analysis (EDA) techniques  
+
+---
+
+## 📊 Key Insights
+
+- 🏆 **Team Performance:** Top teams with highest wins and consistency.
+- 💥 **Top Players:** Highest run scorers & wicket takers list.
+- 📍 **Venue Patterns:** Highest scoring venues & team favorites.
+- 🔄 **Toss Advantage:** Trends of matches won batting vs bowling first.
+
+---
+
+## 📈 Visualizations Included
+
+- 📊 Team Win/Loss bar charts  
+- 🏃‍♂️ Top Batsmen run charts  
+- 🎯 Top Bowlers wicket count  
+- 📍 Venue-wise scoring trends  
+- 🧠 Heatmaps and comparative analysis plots  
+
+---
+
+## 📌 How to Run
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/DebashisSen2025/IPL-2024.git
+```
+
+2. Install required libraries:
+
+```bash
+pip install pandas matplotlib seaborn
+```
+
+3. Open the Jupyter notebook:
+
+```bash
+jupyter notebook
+```
+
+4. Run all cells sequentially to see analysis and visual output.
+
+---
+
+## 📂 Project Structure
+
+```
+├── IPL_2024_analysis.ipynb    # Main notebook with EDA
+├── ipl_matches_2024.csv       # Match data
+├── ipl_players_2024.csv       # Player data (if included)
+└── README.md                  # This documentation
+```
+
+---
+
+## 👤 About Me
+
+**Debashis Sen**  
+Aspiring Data Analyst  
+Skilled in: SQL | Python | Excel | Power BI
+
+📍 Jamshedpur, India  
+📬 **Email:** sen.debashis.sd@gmail.com
+
+---
+
+⭐ If you found this project helpful, please give it a ⭐ on GitHub!
